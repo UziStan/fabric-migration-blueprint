@@ -133,20 +133,9 @@ lh_esdc_benefits/
 
 ---
 
-## Part of a 3-Project Portfolio
-
-This is **Project 1** of a three-project Microsoft Fabric data engineering portfolio:
-
-| # | Project | Target | Status |
-|---|---------|--------|--------|
-| 1 | **Legacy-to-Lakehouse Migration** (this repo) | Database Migration Team | ✅ Complete |
-| 2 | Automated Data Quality Framework | Integrity Services | 🔄 Next |
-| 3 | Enterprise Governance & Semantic Layer | IITB | 📋 Planned |
-
-The three projects chain together: **Migrate → Validate → Govern**
+![screenshot](docs/screenshots/‏Migration quality assurance report.jpg
 
 ---
-
 ## Certification
 
 This project demonstrates competency across DP-700 (Microsoft Fabric Data Engineer Associate) exam domains:
