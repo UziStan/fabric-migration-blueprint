@@ -30,7 +30,18 @@ Built with real Government of Canada datasets from [open.canada.ca](https://open
                    _batch_id          X-value removal      gold_fact_benefits
                                       surrogate keys
 ```
+## Screenshots
 
+### Lakehouse Table Inventory (Bronze/Silver/Gold)
+![screenshot](docs/screenshots/01_lakehouse_tables.png.jpg)
+
+### Pipeline Orchestration
+![screenshot](docs/screenshots/02_pipeline.png.jpg)
+
+### Power BI Executive Dashboard
+![screenshot](docs/screenshots/03_powerbi_dashboard.png.jpg)
+
+---
 **Pipeline Orchestration:**
 ```
 01_source_assessment → 02_bronze_ingestion → 03_silver_transformation → 05_migration_validation
