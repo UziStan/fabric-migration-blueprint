@@ -38,6 +38,9 @@ Built with real Government of Canada datasets from [open.canada.ca](https://open
 ### Pipeline Orchestration
 ![screenshot](docs/screenshots/02_pipeline.png.jpg)
 
+### Migration Validation — All Checks Passed
+![screenshot](docs/screenshots/04_migration_validation.jpg)
+
 ### Power BI Executive Dashboard
 ![screenshot](docs/screenshots/03_powerbi_dashboard.png.jpg)
 
