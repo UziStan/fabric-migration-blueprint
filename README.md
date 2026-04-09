@@ -9,6 +9,9 @@ Built with real Government of Canada datasets from [open.canada.ca](https://open
 ![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=flat&logo=powerbi)
 ![DP-700](https://img.shields.io/badge/DP--700-Certified-green?style=flat)
 
+![screenshot](fabric workspace screenshots/PowerBI report screenshot.jpg).
+
+
 
 ---
 
