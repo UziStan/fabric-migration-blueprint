@@ -9,6 +9,10 @@ Built with real Government of Canada datasets from [open.canada.ca](https://open
 ![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=flat&logo=powerbi)
 ![DP-700](https://img.shields.io/badge/DP--700-Certified-green?style=flat)
 
+![screenshot](fabric workspace screenshots/PowerBI report screenshot.jpg).
+
+
+
 ---
 
 ## Architecture
@@ -133,20 +137,11 @@ lh_esdc_benefits/
 
 ---
 
-## Part of a 3-Project Portfolio
 
-This is **Project 1** of a three-project Microsoft Fabric data engineering portfolio:
+![screenshot](docs/screenshots/‏qualityassurancereport.jpg
 
-| # | Project | Target | Status |
-|---|---------|--------|--------|
-| 1 | **Legacy-to-Lakehouse Migration** (this repo) | Database Migration Team | ✅ Complete |
-| 2 | Automated Data Quality Framework | Integrity Services | 🔄 Next |
-| 3 | Enterprise Governance & Semantic Layer | IITB | 📋 Planned |
-
-The three projects chain together: **Migrate → Validate → Govern**
 
 ---
-
 ## Certification
 
 This project demonstrates competency across DP-700 (Microsoft Fabric Data Engineer Associate) exam domains:
